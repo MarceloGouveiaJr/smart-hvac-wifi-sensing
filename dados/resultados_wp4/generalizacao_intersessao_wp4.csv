@@ -1,0 +1,4 @@
+modelo,acc_intersessao_pct,f1_macro
+Random Forest,19.4581,0.1910
+SVM (RBF),17.9803,0.1772
+MLP (64-32),15.2709,0.1530

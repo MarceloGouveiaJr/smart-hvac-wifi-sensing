@@ -1,0 +1,4 @@
+modelo,acc_interdias_pct,f1_macro
+Random Forest,62.5247,0.3847
+SVM (RBF),62.5247,0.3847
+MLP (64-32),90.9270,0.8988

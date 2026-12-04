@@ -1,0 +1,7 @@
+feature_set,modelo,cv5_acc_pct,intersessao_acc_pct,intersessao_f1,interdias_acc_pct,interdias_f1
+X_full,Random Forest,97.0021,19.4581,0.1910,62.5247,0.3847
+X_full,SVM (RBF),95.2631,17.9803,0.1772,62.5247,0.3847
+X_full,MLP (64-32),92.1007,15.2709,0.1530,90.9270,0.8988
+X_dyn,Random Forest,86.8526,31.2808,0.3002,61.9329,0.3825
+X_dyn,SVM (RBF),88.9505,30.2956,0.2989,65.8777,0.4787
+X_dyn,MLP (64-32),88.5265,30.2956,0.2950,61.7357,0.3865

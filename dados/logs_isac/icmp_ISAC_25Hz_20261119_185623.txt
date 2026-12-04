@@ -1,0 +1,11 @@
+Freq: 25.0 Hz | Duracao: 70s | Alvos: ['10.42.0.107', '10.42.0.144', '10.42.0.147']
+
+[10.42.0.107]
+  1726 packets transmitted, 1726 received, 0% packet loss, time 69991ms
+  rtt min/avg/max/mdev = 1.216/3.212/57.172/3.017 ms, pipe 2
+[10.42.0.144]
+  1726 packets transmitted, 1726 received, 0% packet loss, time 69988ms
+  rtt min/avg/max/mdev = 1.190/3.850/58.008/3.457 ms, pipe 2
+[10.42.0.147]
+  1726 packets transmitted, 1726 received, 0% packet loss, time 69974ms
+  rtt min/avg/max/mdev = 1.193/4.019/61.019/3.156 ms, pipe 2

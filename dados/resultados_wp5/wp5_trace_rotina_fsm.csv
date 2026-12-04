@@ -1,0 +1,721 @@
+idx,t_min,fase,gt_cls,pred_ml,luz_bruto,hvac_bruto,fsm_estado,luz_fsm,hvac_fsm
+0,0.0,1. Vazio Inicial,0,0,0,26,0,0,26
+1,0.025,1. Vazio Inicial,0,0,0,26,0,0,26
+2,0.05,1. Vazio Inicial,0,0,0,26,0,0,26
+3,0.075,1. Vazio Inicial,0,0,0,26,0,0,26
+4,0.1,1. Vazio Inicial,0,0,0,26,0,0,26
+5,0.125,1. Vazio Inicial,0,0,0,26,0,0,26
+6,0.15,1. Vazio Inicial,0,0,0,26,0,0,26
+7,0.175,1. Vazio Inicial,0,0,0,26,0,0,26
+8,0.2,1. Vazio Inicial,0,0,0,26,0,0,26
+9,0.225,1. Vazio Inicial,0,0,0,26,0,0,26
+10,0.25,1. Vazio Inicial,0,0,0,26,0,0,26
+11,0.275,1. Vazio Inicial,0,0,0,26,0,0,26
+12,0.3,1. Vazio Inicial,0,0,0,26,0,0,26
+13,0.325,1. Vazio Inicial,0,0,0,26,0,0,26
+14,0.35,1. Vazio Inicial,0,0,0,26,0,0,26
+15,0.375,1. Vazio Inicial,0,0,0,26,0,0,26
+16,0.4,1. Vazio Inicial,0,0,0,26,0,0,26
+17,0.425,1. Vazio Inicial,0,0,0,26,0,0,26
+18,0.45,1. Vazio Inicial,0,0,0,26,0,0,26
+19,0.475,1. Vazio Inicial,0,0,0,26,0,0,26
+20,0.5,1. Vazio Inicial,0,0,0,26,0,0,26
+21,0.525,1. Vazio Inicial,0,0,0,26,0,0,26
+22,0.55,1. Vazio Inicial,0,0,0,26,0,0,26
+23,0.575,1. Vazio Inicial,0,0,0,26,0,0,26
+24,0.6,1. Vazio Inicial,0,0,0,26,0,0,26
+25,0.625,1. Vazio Inicial,0,0,0,26,0,0,26
+26,0.65,1. Vazio Inicial,0,0,0,26,0,0,26
+27,0.675,1. Vazio Inicial,0,0,0,26,0,0,26
+28,0.7,1. Vazio Inicial,0,0,0,26,0,0,26
+29,0.725,1. Vazio Inicial,0,0,0,26,0,0,26
+30,0.75,1. Vazio Inicial,0,0,0,26,0,0,26
+31,0.775,1. Vazio Inicial,0,0,0,26,0,0,26
+32,0.8,1. Vazio Inicial,0,0,0,26,0,0,26
+33,0.825,1. Vazio Inicial,0,0,0,26,0,0,26
+34,0.85,1. Vazio Inicial,0,0,0,26,0,0,26
+35,0.875,1. Vazio Inicial,0,0,0,26,0,0,26
+36,0.9,1. Vazio Inicial,0,0,0,26,0,0,26
+37,0.925,1. Vazio Inicial,0,0,0,26,0,0,26
+38,0.95,1. Vazio Inicial,0,0,0,26,0,0,26
+39,0.975,1. Vazio Inicial,0,0,0,26,0,0,26
+40,1.0,1. Vazio Inicial,0,0,0,26,0,0,26
+41,1.025,1. Vazio Inicial,0,0,0,26,0,0,26
+42,1.05,1. Vazio Inicial,0,0,0,26,0,0,26
+43,1.075,1. Vazio Inicial,0,0,0,26,0,0,26
+44,1.1,1. Vazio Inicial,0,0,0,26,0,0,26
+45,1.125,1. Vazio Inicial,0,0,0,26,0,0,26
+46,1.15,1. Vazio Inicial,0,0,0,26,0,0,26
+47,1.175,1. Vazio Inicial,0,0,0,26,0,0,26
+48,1.2,1. Vazio Inicial,0,0,0,26,0,0,26
+49,1.225,1. Vazio Inicial,0,0,0,26,0,0,26
+50,1.25,1. Vazio Inicial,0,0,0,26,0,0,26
+51,1.275,1. Vazio Inicial,0,0,0,26,0,0,26
+52,1.3,1. Vazio Inicial,0,0,0,26,0,0,26
+53,1.325,1. Vazio Inicial,0,0,0,26,0,0,26
+54,1.35,1. Vazio Inicial,0,0,0,26,0,0,26
+55,1.375,1. Vazio Inicial,0,0,0,26,0,0,26
+56,1.4,1. Vazio Inicial,0,0,0,26,0,0,26
+57,1.425,1. Vazio Inicial,0,0,0,26,0,0,26
+58,1.45,1. Vazio Inicial,0,0,0,26,0,0,26
+59,1.475,1. Vazio Inicial,0,0,0,26,0,0,26
+60,1.5,2. Entrada e Circulacao,2,2,1,21,0,0,26
+61,1.525,2. Entrada e Circulacao,2,2,1,21,1,1,23
+62,1.55,2. Entrada e Circulacao,2,2,1,21,1,1,23
+63,1.575,2. Entrada e Circulacao,2,1,1,23,1,1,23
+64,1.6,2. Entrada e Circulacao,2,1,1,23,1,1,23
+65,1.625,2. Entrada e Circulacao,2,1,1,23,1,1,23
+66,1.65,2. Entrada e Circulacao,2,1,1,23,1,1,23
+67,1.675,2. Entrada e Circulacao,2,1,1,23,1,1,23
+68,1.7,2. Entrada e Circulacao,2,1,1,23,1,1,23
+69,1.725,2. Entrada e Circulacao,2,2,1,21,1,1,23
+70,1.75,2. Entrada e Circulacao,2,1,1,23,1,1,23
+71,1.775,2. Entrada e Circulacao,2,1,1,23,1,1,23
+72,1.8,2. Entrada e Circulacao,2,1,1,23,1,1,23
+73,1.825,2. Entrada e Circulacao,2,1,1,23,1,1,23
+74,1.85,2. Entrada e Circulacao,2,1,1,23,1,1,23
+75,1.875,2. Entrada e Circulacao,2,1,1,23,1,1,23
+76,1.9,2. Entrada e Circulacao,2,1,1,23,1,1,23
+77,1.925,2. Entrada e Circulacao,2,1,1,23,1,1,23
+78,1.95,2. Entrada e Circulacao,2,1,1,23,1,1,23
+79,1.975,2. Entrada e Circulacao,2,1,1,23,1,1,23
+80,2.0,2. Entrada e Circulacao,2,2,1,21,1,1,23
+81,2.025,2. Entrada e Circulacao,2,1,1,23,1,1,23
+82,2.05,2. Entrada e Circulacao,2,2,1,21,1,1,23
+83,2.075,2. Entrada e Circulacao,2,1,1,23,1,1,23
+84,2.1,2. Entrada e Circulacao,2,1,1,23,1,1,23
+85,2.125,2. Entrada e Circulacao,2,1,1,23,1,1,23
+86,2.15,2. Entrada e Circulacao,2,2,1,21,1,1,23
+87,2.175,2. Entrada e Circulacao,2,2,1,21,1,1,23
+88,2.2,2. Entrada e Circulacao,2,2,1,21,1,1,23
+89,2.225,2. Entrada e Circulacao,2,2,1,21,1,1,23
+90,2.25,2. Entrada e Circulacao,2,2,1,21,1,1,23
+91,2.275,2. Entrada e Circulacao,2,2,1,21,1,1,23
+92,2.3,2. Entrada e Circulacao,2,2,1,21,1,1,23
+93,2.325,2. Entrada e Circulacao,2,1,1,23,1,1,23
+94,2.35,2. Entrada e Circulacao,2,2,1,21,1,1,23
+95,2.375,2. Entrada e Circulacao,2,2,1,21,1,1,23
+96,2.4,2. Entrada e Circulacao,2,1,1,23,1,1,23
+97,2.425,2. Entrada e Circulacao,2,1,1,23,1,1,23
+98,2.45,2. Entrada e Circulacao,2,2,1,21,1,1,23
+99,2.475,2. Entrada e Circulacao,2,2,1,21,1,1,23
+100,2.5,2. Entrada e Circulacao,2,2,1,21,1,1,23
+101,2.525,2. Entrada e Circulacao,2,2,1,21,1,1,23
+102,2.55,2. Entrada e Circulacao,2,2,1,21,1,1,23
+103,2.575,2. Entrada e Circulacao,2,2,1,21,1,1,23
+104,2.6,2. Entrada e Circulacao,2,2,1,21,1,1,23
+105,2.625,2. Entrada e Circulacao,2,2,1,21,1,1,23
+106,2.65,2. Entrada e Circulacao,2,2,1,21,1,1,23
+107,2.675,2. Entrada e Circulacao,2,2,1,21,1,1,23
+108,2.7,2. Entrada e Circulacao,2,2,1,21,1,1,23
+109,2.725,2. Entrada e Circulacao,2,2,1,21,1,1,23
+110,2.75,2. Entrada e Circulacao,2,2,1,21,1,1,23
+111,2.775,2. Entrada e Circulacao,2,1,1,23,1,1,23
+112,2.8,2. Entrada e Circulacao,2,1,1,23,1,1,23
+113,2.825,2. Entrada e Circulacao,2,1,1,23,1,1,23
+114,2.85,2. Entrada e Circulacao,2,2,1,21,1,1,23
+115,2.875,2. Entrada e Circulacao,2,2,1,21,1,1,23
+116,2.9,2. Entrada e Circulacao,2,2,1,21,1,1,23
+117,2.925,2. Entrada e Circulacao,2,2,1,21,2,1,21
+118,2.95,2. Entrada e Circulacao,2,2,1,21,2,1,21
+119,2.975,2. Entrada e Circulacao,2,2,1,21,2,1,21
+120,3.0,2. Entrada e Circulacao,2,2,1,21,2,1,21
+121,3.025,2. Entrada e Circulacao,2,2,1,21,2,1,21
+122,3.05,2. Entrada e Circulacao,2,2,1,21,2,1,21
+123,3.075,2. Entrada e Circulacao,2,2,1,21,2,1,21
+124,3.1,2. Entrada e Circulacao,2,2,1,21,2,1,21
+125,3.125,2. Entrada e Circulacao,2,2,1,21,2,1,21
+126,3.15,2. Entrada e Circulacao,2,2,1,21,2,1,21
+127,3.175,2. Entrada e Circulacao,2,2,1,21,2,1,21
+128,3.2,2. Entrada e Circulacao,2,2,1,21,2,1,21
+129,3.225,2. Entrada e Circulacao,2,2,1,21,2,1,21
+130,3.25,2. Entrada e Circulacao,2,2,1,21,2,1,21
+131,3.275,2. Entrada e Circulacao,2,2,1,21,2,1,21
+132,3.3,2. Entrada e Circulacao,2,2,1,21,2,1,21
+133,3.325,2. Entrada e Circulacao,2,2,1,21,2,1,21
+134,3.35,2. Entrada e Circulacao,2,2,1,21,2,1,21
+135,3.375,2. Entrada e Circulacao,2,2,1,21,2,1,21
+136,3.4,2. Entrada e Circulacao,2,1,1,23,2,1,21
+137,3.425,2. Entrada e Circulacao,2,2,1,21,2,1,21
+138,3.45,2. Entrada e Circulacao,2,1,1,23,2,1,21
+139,3.475,2. Entrada e Circulacao,2,1,1,23,2,1,21
+140,3.5,2. Entrada e Circulacao,2,2,1,21,2,1,21
+141,3.525,2. Entrada e Circulacao,2,2,1,21,2,1,21
+142,3.55,2. Entrada e Circulacao,2,2,1,21,2,1,21
+143,3.575,2. Entrada e Circulacao,2,2,1,21,2,1,21
+144,3.6,2. Entrada e Circulacao,2,2,1,21,2,1,21
+145,3.625,2. Entrada e Circulacao,2,1,1,23,2,1,21
+146,3.65,2. Entrada e Circulacao,2,1,1,23,2,1,21
+147,3.675,2. Entrada e Circulacao,2,2,1,21,2,1,21
+148,3.7,2. Entrada e Circulacao,2,2,1,21,2,1,21
+149,3.725,2. Entrada e Circulacao,2,2,1,21,2,1,21
+150,3.75,2. Entrada e Circulacao,2,2,1,21,2,1,21
+151,3.775,2. Entrada e Circulacao,2,2,1,21,2,1,21
+152,3.8,2. Entrada e Circulacao,2,2,1,21,2,1,21
+153,3.825,2. Entrada e Circulacao,2,2,1,21,2,1,21
+154,3.85,2. Entrada e Circulacao,2,2,1,21,2,1,21
+155,3.875,2. Entrada e Circulacao,2,1,1,23,2,1,21
+156,3.9,2. Entrada e Circulacao,2,1,1,23,2,1,21
+157,3.925,2. Entrada e Circulacao,2,2,1,21,2,1,21
+158,3.95,2. Entrada e Circulacao,2,2,1,21,2,1,21
+159,3.975,2. Entrada e Circulacao,2,2,1,21,2,1,21
+160,4.0,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+161,4.025,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+162,4.05,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+163,4.075,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+164,4.1,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+165,4.125,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+166,4.15,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+167,4.175,3. Trabalho em Bancadas,1,2,1,21,2,1,21
+168,4.2,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+169,4.225,3. Trabalho em Bancadas,1,2,1,21,2,1,21
+170,4.25,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+171,4.275,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+172,4.3,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+173,4.325,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+174,4.35,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+175,4.375,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+176,4.4,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+177,4.425,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+178,4.45,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+179,4.475,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+180,4.5,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+181,4.525,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+182,4.55,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+183,4.575,3. Trabalho em Bancadas,1,2,1,21,2,1,21
+184,4.6,3. Trabalho em Bancadas,1,2,1,21,2,1,21
+185,4.625,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+186,4.65,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+187,4.675,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+188,4.7,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+189,4.725,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+190,4.75,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+191,4.775,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+192,4.8,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+193,4.825,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+194,4.85,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+195,4.875,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+196,4.9,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+197,4.925,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+198,4.95,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+199,4.975,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+200,5.0,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+201,5.025,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+202,5.05,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+203,5.075,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+204,5.1,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+205,5.125,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+206,5.15,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+207,5.175,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+208,5.2,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+209,5.225,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+210,5.25,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+211,5.275,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+212,5.3,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+213,5.325,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+214,5.35,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+215,5.375,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+216,5.4,3. Trabalho em Bancadas,1,2,1,21,2,1,21
+217,5.425,3. Trabalho em Bancadas,1,2,1,21,2,1,21
+218,5.45,3. Trabalho em Bancadas,1,2,1,21,2,1,21
+219,5.475,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+220,5.5,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+221,5.525,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+222,5.55,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+223,5.575,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+224,5.6,3. Trabalho em Bancadas,1,2,1,21,2,1,21
+225,5.625,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+226,5.65,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+227,5.675,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+228,5.7,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+229,5.725,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+230,5.75,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+231,5.775,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+232,5.8,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+233,5.825,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+234,5.85,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+235,5.875,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+236,5.9,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+237,5.925,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+238,5.95,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+239,5.975,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+240,6.0,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+241,6.025,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+242,6.05,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+243,6.075,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+244,6.1,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+245,6.125,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+246,6.15,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+247,6.175,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+248,6.2,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+249,6.225,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+250,6.25,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+251,6.275,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+252,6.3,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+253,6.325,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+254,6.35,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+255,6.375,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+256,6.4,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+257,6.425,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+258,6.45,3. Trabalho em Bancadas,1,2,1,21,2,1,21
+259,6.475,3. Trabalho em Bancadas,1,2,1,21,2,1,21
+260,6.5,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+261,6.525,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+262,6.55,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+263,6.575,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+264,6.6,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+265,6.625,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+266,6.65,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+267,6.675,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+268,6.7,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+269,6.725,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+270,6.75,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+271,6.775,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+272,6.8,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+273,6.825,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+274,6.85,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+275,6.875,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+276,6.9,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+277,6.925,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+278,6.95,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+279,6.975,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+280,7.0,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+281,7.025,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+282,7.05,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+283,7.075,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+284,7.1,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+285,7.125,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+286,7.15,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+287,7.175,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+288,7.2,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+289,7.225,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+290,7.25,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+291,7.275,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+292,7.3,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+293,7.325,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+294,7.35,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+295,7.375,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+296,7.4,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+297,7.425,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+298,7.45,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+299,7.475,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+300,7.5,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+301,7.525,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+302,7.55,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+303,7.575,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+304,7.6,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+305,7.625,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+306,7.65,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+307,7.675,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+308,7.7,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+309,7.725,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+310,7.75,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+311,7.775,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+312,7.8,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+313,7.825,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+314,7.85,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+315,7.875,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+316,7.9,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+317,7.925,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+318,7.95,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+319,7.975,3. Trabalho em Bancadas,1,1,1,23,2,1,21
+320,8.0,"4. Saida Breve (1,5 min)",0,0,0,26,2,1,21
+321,8.025,"4. Saida Breve (1,5 min)",0,0,0,26,2,1,21
+322,8.05,"4. Saida Breve (1,5 min)",0,0,0,26,2,1,21
+323,8.075,"4. Saida Breve (1,5 min)",0,0,0,26,2,1,21
+324,8.1,"4. Saida Breve (1,5 min)",0,0,0,26,2,1,21
+325,8.125,"4. Saida Breve (1,5 min)",0,0,0,26,2,1,21
+326,8.15,"4. Saida Breve (1,5 min)",0,0,0,26,2,1,21
+327,8.175,"4. Saida Breve (1,5 min)",0,0,0,26,2,1,21
+328,8.2,"4. Saida Breve (1,5 min)",0,0,0,26,2,1,21
+329,8.225,"4. Saida Breve (1,5 min)",0,0,0,26,2,1,21
+330,8.25,"4. Saida Breve (1,5 min)",0,0,0,26,2,1,21
+331,8.275,"4. Saida Breve (1,5 min)",0,0,0,26,2,1,21
+332,8.3,"4. Saida Breve (1,5 min)",0,0,0,26,2,1,21
+333,8.325,"4. Saida Breve (1,5 min)",0,0,0,26,2,1,21
+334,8.35,"4. Saida Breve (1,5 min)",0,0,0,26,2,1,21
+335,8.375,"4. Saida Breve (1,5 min)",0,0,0,26,2,1,21
+336,8.4,"4. Saida Breve (1,5 min)",0,0,0,26,2,1,21
+337,8.425,"4. Saida Breve (1,5 min)",0,0,0,26,2,1,21
+338,8.45,"4. Saida Breve (1,5 min)",0,0,0,26,2,1,21
+339,8.475,"4. Saida Breve (1,5 min)",0,0,0,26,2,1,21
+340,8.5,"4. Saida Breve (1,5 min)",0,0,0,26,2,1,21
+341,8.525,"4. Saida Breve (1,5 min)",0,0,0,26,2,1,21
+342,8.55,"4. Saida Breve (1,5 min)",0,0,0,26,2,1,21
+343,8.575,"4. Saida Breve (1,5 min)",0,0,0,26,2,1,21
+344,8.6,"4. Saida Breve (1,5 min)",0,0,0,26,2,1,21
+345,8.625,"4. Saida Breve (1,5 min)",0,0,0,26,2,1,21
+346,8.65,"4. Saida Breve (1,5 min)",0,0,0,26,2,1,21
+347,8.675,"4. Saida Breve (1,5 min)",0,0,0,26,2,1,21
+348,8.7,"4. Saida Breve (1,5 min)",0,0,0,26,2,1,21
+349,8.725,"4. Saida Breve (1,5 min)",0,0,0,26,2,1,21
+350,8.75,"4. Saida Breve (1,5 min)",0,0,0,26,2,1,21
+351,8.775,"4. Saida Breve (1,5 min)",0,0,0,26,2,1,21
+352,8.8,"4. Saida Breve (1,5 min)",0,0,0,26,2,1,21
+353,8.825,"4. Saida Breve (1,5 min)",0,0,0,26,2,1,21
+354,8.85,"4. Saida Breve (1,5 min)",0,0,0,26,2,1,21
+355,8.875,"4. Saida Breve (1,5 min)",0,0,0,26,2,1,21
+356,8.9,"4. Saida Breve (1,5 min)",0,0,0,26,2,1,21
+357,8.925,"4. Saida Breve (1,5 min)",0,0,0,26,2,1,21
+358,8.95,"4. Saida Breve (1,5 min)",0,0,0,26,2,1,21
+359,8.975,"4. Saida Breve (1,5 min)",0,0,0,26,3,1,24
+360,9.0,"4. Saida Breve (1,5 min)",0,0,0,26,3,1,24
+361,9.025,"4. Saida Breve (1,5 min)",0,0,0,26,3,1,24
+362,9.05,"4. Saida Breve (1,5 min)",0,0,0,26,3,1,24
+363,9.075,"4. Saida Breve (1,5 min)",0,0,0,26,3,1,24
+364,9.1,"4. Saida Breve (1,5 min)",0,0,0,26,3,1,24
+365,9.125,"4. Saida Breve (1,5 min)",0,0,0,26,3,1,24
+366,9.15,"4. Saida Breve (1,5 min)",0,0,0,26,3,1,24
+367,9.175,"4. Saida Breve (1,5 min)",0,0,0,26,3,1,24
+368,9.2,"4. Saida Breve (1,5 min)",0,0,0,26,3,1,24
+369,9.225,"4. Saida Breve (1,5 min)",0,0,0,26,3,1,24
+370,9.25,"4. Saida Breve (1,5 min)",0,0,0,26,3,1,24
+371,9.275,"4. Saida Breve (1,5 min)",0,0,0,26,3,1,24
+372,9.3,"4. Saida Breve (1,5 min)",0,0,0,26,3,1,24
+373,9.325,"4. Saida Breve (1,5 min)",0,0,0,26,3,1,24
+374,9.35,"4. Saida Breve (1,5 min)",0,0,0,26,3,1,24
+375,9.375,"4. Saida Breve (1,5 min)",0,0,0,26,3,1,24
+376,9.4,"4. Saida Breve (1,5 min)",0,0,0,26,3,1,24
+377,9.425,"4. Saida Breve (1,5 min)",0,0,0,26,3,1,24
+378,9.45,"4. Saida Breve (1,5 min)",0,0,0,26,3,1,24
+379,9.475,"4. Saida Breve (1,5 min)",0,0,0,26,3,1,24
+380,9.5,5. Retorno as Bancadas,1,1,1,23,1,1,23
+381,9.525,5. Retorno as Bancadas,1,1,1,23,1,1,23
+382,9.55,5. Retorno as Bancadas,1,1,1,23,1,1,23
+383,9.575,5. Retorno as Bancadas,1,1,1,23,1,1,23
+384,9.6,5. Retorno as Bancadas,1,1,1,23,1,1,23
+385,9.625,5. Retorno as Bancadas,1,1,1,23,1,1,23
+386,9.65,5. Retorno as Bancadas,1,1,1,23,1,1,23
+387,9.675,5. Retorno as Bancadas,1,1,1,23,1,1,23
+388,9.7,5. Retorno as Bancadas,1,1,1,23,1,1,23
+389,9.725,5. Retorno as Bancadas,1,1,1,23,1,1,23
+390,9.75,5. Retorno as Bancadas,1,1,1,23,1,1,23
+391,9.775,5. Retorno as Bancadas,1,1,1,23,1,1,23
+392,9.8,5. Retorno as Bancadas,1,1,1,23,1,1,23
+393,9.825,5. Retorno as Bancadas,1,1,1,23,1,1,23
+394,9.85,5. Retorno as Bancadas,1,1,1,23,1,1,23
+395,9.875,5. Retorno as Bancadas,1,1,1,23,1,1,23
+396,9.9,5. Retorno as Bancadas,1,1,1,23,1,1,23
+397,9.925,5. Retorno as Bancadas,1,1,1,23,1,1,23
+398,9.95,5. Retorno as Bancadas,1,1,1,23,1,1,23
+399,9.975,5. Retorno as Bancadas,1,1,1,23,1,1,23
+400,10.0,5. Retorno as Bancadas,1,1,1,23,1,1,23
+401,10.025,5. Retorno as Bancadas,1,1,1,23,1,1,23
+402,10.05,5. Retorno as Bancadas,1,1,1,23,1,1,23
+403,10.075,5. Retorno as Bancadas,1,1,1,23,1,1,23
+404,10.1,5. Retorno as Bancadas,1,1,1,23,1,1,23
+405,10.125,5. Retorno as Bancadas,1,1,1,23,1,1,23
+406,10.15,5. Retorno as Bancadas,1,1,1,23,1,1,23
+407,10.175,5. Retorno as Bancadas,1,1,1,23,1,1,23
+408,10.2,5. Retorno as Bancadas,1,1,1,23,1,1,23
+409,10.225,5. Retorno as Bancadas,1,1,1,23,1,1,23
+410,10.25,5. Retorno as Bancadas,1,1,1,23,1,1,23
+411,10.275,5. Retorno as Bancadas,1,2,1,21,1,1,23
+412,10.3,5. Retorno as Bancadas,1,2,1,21,1,1,23
+413,10.325,5. Retorno as Bancadas,1,2,1,21,1,1,23
+414,10.35,5. Retorno as Bancadas,1,2,1,21,1,1,23
+415,10.375,5. Retorno as Bancadas,1,1,1,23,1,1,23
+416,10.4,5. Retorno as Bancadas,1,1,1,23,1,1,23
+417,10.425,5. Retorno as Bancadas,1,1,1,23,1,1,23
+418,10.45,5. Retorno as Bancadas,1,1,1,23,1,1,23
+419,10.475,5. Retorno as Bancadas,1,1,1,23,1,1,23
+420,10.5,5. Retorno as Bancadas,1,1,1,23,1,1,23
+421,10.525,5. Retorno as Bancadas,1,1,1,23,1,1,23
+422,10.55,5. Retorno as Bancadas,1,1,1,23,1,1,23
+423,10.575,5. Retorno as Bancadas,1,1,1,23,1,1,23
+424,10.6,5. Retorno as Bancadas,1,1,1,23,1,1,23
+425,10.625,5. Retorno as Bancadas,1,2,1,21,1,1,23
+426,10.65,5. Retorno as Bancadas,1,1,1,23,1,1,23
+427,10.675,5. Retorno as Bancadas,1,2,1,21,1,1,23
+428,10.7,5. Retorno as Bancadas,1,1,1,23,1,1,23
+429,10.725,5. Retorno as Bancadas,1,1,1,23,1,1,23
+430,10.75,5. Retorno as Bancadas,1,1,1,23,1,1,23
+431,10.775,5. Retorno as Bancadas,1,1,1,23,1,1,23
+432,10.8,5. Retorno as Bancadas,1,1,1,23,1,1,23
+433,10.825,5. Retorno as Bancadas,1,1,1,23,1,1,23
+434,10.85,5. Retorno as Bancadas,1,1,1,23,1,1,23
+435,10.875,5. Retorno as Bancadas,1,1,1,23,1,1,23
+436,10.9,5. Retorno as Bancadas,1,1,1,23,1,1,23
+437,10.925,5. Retorno as Bancadas,1,1,1,23,1,1,23
+438,10.95,5. Retorno as Bancadas,1,1,1,23,1,1,23
+439,10.975,5. Retorno as Bancadas,1,1,1,23,1,1,23
+440,11.0,6. Saida Definitiva,0,0,0,26,1,1,23
+441,11.025,6. Saida Definitiva,0,0,0,26,1,1,23
+442,11.05,6. Saida Definitiva,0,0,0,26,1,1,23
+443,11.075,6. Saida Definitiva,0,0,0,26,1,1,23
+444,11.1,6. Saida Definitiva,0,0,0,26,1,1,23
+445,11.125,6. Saida Definitiva,0,0,0,26,1,1,23
+446,11.15,6. Saida Definitiva,0,0,0,26,1,1,23
+447,11.175,6. Saida Definitiva,0,0,0,26,1,1,23
+448,11.2,6. Saida Definitiva,0,0,0,26,1,1,23
+449,11.225,6. Saida Definitiva,0,0,0,26,1,1,23
+450,11.25,6. Saida Definitiva,0,0,0,26,1,1,23
+451,11.275,6. Saida Definitiva,0,0,0,26,1,1,23
+452,11.3,6. Saida Definitiva,0,0,0,26,1,1,23
+453,11.325,6. Saida Definitiva,0,0,0,26,1,1,23
+454,11.35,6. Saida Definitiva,0,0,0,26,1,1,23
+455,11.375,6. Saida Definitiva,0,0,0,26,1,1,23
+456,11.4,6. Saida Definitiva,0,0,0,26,1,1,23
+457,11.425,6. Saida Definitiva,0,0,0,26,1,1,23
+458,11.45,6. Saida Definitiva,0,0,0,26,1,1,23
+459,11.475,6. Saida Definitiva,0,0,0,26,1,1,23
+460,11.5,6. Saida Definitiva,0,0,0,26,1,1,23
+461,11.525,6. Saida Definitiva,0,0,0,26,1,1,23
+462,11.55,6. Saida Definitiva,0,0,0,26,1,1,23
+463,11.575,6. Saida Definitiva,0,0,0,26,1,1,23
+464,11.6,6. Saida Definitiva,0,0,0,26,1,1,23
+465,11.625,6. Saida Definitiva,0,0,0,26,1,1,23
+466,11.65,6. Saida Definitiva,0,0,0,26,1,1,23
+467,11.675,6. Saida Definitiva,0,0,0,26,1,1,23
+468,11.7,6. Saida Definitiva,0,0,0,26,1,1,23
+469,11.725,6. Saida Definitiva,0,0,0,26,1,1,23
+470,11.75,6. Saida Definitiva,0,0,0,26,1,1,23
+471,11.775,6. Saida Definitiva,0,0,0,26,1,1,23
+472,11.8,6. Saida Definitiva,0,0,0,26,1,1,23
+473,11.825,6. Saida Definitiva,0,0,0,26,1,1,23
+474,11.85,6. Saida Definitiva,0,0,0,26,1,1,23
+475,11.875,6. Saida Definitiva,0,0,0,26,1,1,23
+476,11.9,6. Saida Definitiva,0,0,0,26,1,1,23
+477,11.925,6. Saida Definitiva,0,0,0,26,1,1,23
+478,11.95,6. Saida Definitiva,0,0,0,26,1,1,23
+479,11.975,6. Saida Definitiva,0,0,0,26,3,1,24
+480,12.0,6. Saida Definitiva,0,0,0,26,3,1,24
+481,12.025,6. Saida Definitiva,0,0,0,26,3,1,24
+482,12.05,6. Saida Definitiva,0,0,0,26,3,1,24
+483,12.075,6. Saida Definitiva,0,0,0,26,3,1,24
+484,12.1,6. Saida Definitiva,0,0,0,26,3,1,24
+485,12.125,6. Saida Definitiva,0,0,0,26,3,1,24
+486,12.15,6. Saida Definitiva,0,0,0,26,3,1,24
+487,12.175,6. Saida Definitiva,0,0,0,26,3,1,24
+488,12.2,6. Saida Definitiva,0,0,0,26,3,1,24
+489,12.225,6. Saida Definitiva,0,0,0,26,3,1,24
+490,12.25,6. Saida Definitiva,0,0,0,26,3,1,24
+491,12.275,6. Saida Definitiva,0,0,0,26,3,1,24
+492,12.3,6. Saida Definitiva,0,0,0,26,3,1,24
+493,12.325,6. Saida Definitiva,0,0,0,26,3,1,24
+494,12.35,6. Saida Definitiva,0,0,0,26,3,1,24
+495,12.375,6. Saida Definitiva,0,0,0,26,3,1,24
+496,12.4,6. Saida Definitiva,0,0,0,26,3,1,24
+497,12.425,6. Saida Definitiva,0,0,0,26,3,1,24
+498,12.45,6. Saida Definitiva,0,0,0,26,3,1,24
+499,12.475,6. Saida Definitiva,0,0,0,26,3,1,24
+500,12.5,6. Saida Definitiva,0,0,0,26,3,1,24
+501,12.525,6. Saida Definitiva,0,0,0,26,3,1,24
+502,12.55,6. Saida Definitiva,0,0,0,26,3,1,24
+503,12.575,6. Saida Definitiva,0,0,0,26,3,1,24
+504,12.6,6. Saida Definitiva,0,0,0,26,3,1,24
+505,12.625,6. Saida Definitiva,0,0,0,26,3,1,24
+506,12.65,6. Saida Definitiva,0,0,0,26,3,1,24
+507,12.675,6. Saida Definitiva,0,0,0,26,3,1,24
+508,12.7,6. Saida Definitiva,0,0,0,26,3,1,24
+509,12.725,6. Saida Definitiva,0,0,0,26,3,1,24
+510,12.75,6. Saida Definitiva,0,0,0,26,3,1,24
+511,12.775,6. Saida Definitiva,0,0,0,26,3,1,24
+512,12.8,6. Saida Definitiva,0,0,0,26,3,1,24
+513,12.825,6. Saida Definitiva,0,0,0,26,3,1,24
+514,12.85,6. Saida Definitiva,0,0,0,26,3,1,24
+515,12.875,6. Saida Definitiva,0,0,0,26,3,1,24
+516,12.9,6. Saida Definitiva,0,0,0,26,3,1,24
+517,12.925,6. Saida Definitiva,0,0,0,26,3,1,24
+518,12.95,6. Saida Definitiva,0,0,0,26,3,1,24
+519,12.975,6. Saida Definitiva,0,0,0,26,3,1,24
+520,13.0,6. Saida Definitiva,0,0,0,26,3,1,24
+521,13.025,6. Saida Definitiva,0,0,0,26,3,1,24
+522,13.05,6. Saida Definitiva,0,0,0,26,3,1,24
+523,13.075,6. Saida Definitiva,0,0,0,26,3,1,24
+524,13.1,6. Saida Definitiva,0,0,0,26,3,1,24
+525,13.125,6. Saida Definitiva,0,0,0,26,3,1,24
+526,13.15,6. Saida Definitiva,0,0,0,26,3,1,24
+527,13.175,6. Saida Definitiva,0,0,0,26,3,1,24
+528,13.2,6. Saida Definitiva,0,0,0,26,3,1,24
+529,13.225,6. Saida Definitiva,0,0,0,26,3,1,24
+530,13.25,6. Saida Definitiva,0,0,0,26,3,1,24
+531,13.275,6. Saida Definitiva,0,0,0,26,3,1,24
+532,13.3,6. Saida Definitiva,0,0,0,26,3,1,24
+533,13.325,6. Saida Definitiva,0,0,0,26,3,1,24
+534,13.35,6. Saida Definitiva,0,0,0,26,3,1,24
+535,13.375,6. Saida Definitiva,0,0,0,26,3,1,24
+536,13.4,6. Saida Definitiva,0,0,0,26,3,1,24
+537,13.425,6. Saida Definitiva,0,0,0,26,3,1,24
+538,13.45,6. Saida Definitiva,0,0,0,26,3,1,24
+539,13.475,6. Saida Definitiva,0,0,0,26,3,1,24
+540,13.5,6. Saida Definitiva,0,0,0,26,3,1,24
+541,13.525,6. Saida Definitiva,0,0,0,26,3,1,24
+542,13.55,6. Saida Definitiva,0,0,0,26,3,1,24
+543,13.575,6. Saida Definitiva,0,0,0,26,3,1,24
+544,13.6,6. Saida Definitiva,0,0,0,26,3,1,24
+545,13.625,6. Saida Definitiva,0,0,0,26,3,1,24
+546,13.65,6. Saida Definitiva,0,0,0,26,3,1,24
+547,13.675,6. Saida Definitiva,0,0,0,26,3,1,24
+548,13.7,6. Saida Definitiva,0,0,0,26,3,1,24
+549,13.725,6. Saida Definitiva,0,0,0,26,3,1,24
+550,13.75,6. Saida Definitiva,0,0,0,26,3,1,24
+551,13.775,6. Saida Definitiva,0,0,0,26,3,1,24
+552,13.8,6. Saida Definitiva,0,0,0,26,3,1,24
+553,13.825,6. Saida Definitiva,0,0,0,26,3,1,24
+554,13.85,6. Saida Definitiva,0,0,0,26,3,1,24
+555,13.875,6. Saida Definitiva,0,0,0,26,3,1,24
+556,13.9,6. Saida Definitiva,0,0,0,26,3,1,24
+557,13.925,6. Saida Definitiva,0,0,0,26,3,1,24
+558,13.95,6. Saida Definitiva,0,0,0,26,3,1,24
+559,13.975,6. Saida Definitiva,0,0,0,26,3,1,24
+560,14.0,6. Saida Definitiva,0,0,0,26,3,1,24
+561,14.025,6. Saida Definitiva,0,0,0,26,3,1,24
+562,14.05,6. Saida Definitiva,0,0,0,26,3,1,24
+563,14.075,6. Saida Definitiva,0,0,0,26,3,1,24
+564,14.1,6. Saida Definitiva,0,0,0,26,3,1,24
+565,14.125,6. Saida Definitiva,0,0,0,26,3,1,24
+566,14.15,6. Saida Definitiva,0,0,0,26,3,1,24
+567,14.175,6. Saida Definitiva,0,0,0,26,3,1,24
+568,14.2,6. Saida Definitiva,0,0,0,26,3,1,24
+569,14.225,6. Saida Definitiva,0,0,0,26,3,1,24
+570,14.25,6. Saida Definitiva,0,0,0,26,3,1,24
+571,14.275,6. Saida Definitiva,0,0,0,26,3,1,24
+572,14.3,6. Saida Definitiva,0,0,0,26,3,1,24
+573,14.325,6. Saida Definitiva,0,0,0,26,3,1,24
+574,14.35,6. Saida Definitiva,0,0,0,26,3,1,24
+575,14.375,6. Saida Definitiva,0,0,0,26,3,1,24
+576,14.4,6. Saida Definitiva,0,0,0,26,3,1,24
+577,14.425,6. Saida Definitiva,0,0,0,26,3,1,24
+578,14.45,6. Saida Definitiva,0,0,0,26,3,1,24
+579,14.475,6. Saida Definitiva,0,0,0,26,3,1,24
+580,14.5,6. Saida Definitiva,0,0,0,26,3,1,24
+581,14.525,6. Saida Definitiva,0,0,0,26,3,1,24
+582,14.55,6. Saida Definitiva,0,0,0,26,3,1,24
+583,14.575,6. Saida Definitiva,0,0,0,26,3,1,24
+584,14.6,6. Saida Definitiva,0,0,0,26,3,1,24
+585,14.625,6. Saida Definitiva,0,0,0,26,3,1,24
+586,14.65,6. Saida Definitiva,0,0,0,26,3,1,24
+587,14.675,6. Saida Definitiva,0,0,0,26,3,1,24
+588,14.7,6. Saida Definitiva,0,0,0,26,3,1,24
+589,14.725,6. Saida Definitiva,0,0,0,26,3,1,24
+590,14.75,6. Saida Definitiva,0,0,0,26,3,1,24
+591,14.775,6. Saida Definitiva,0,0,0,26,3,1,24
+592,14.8,6. Saida Definitiva,0,0,0,26,3,1,24
+593,14.825,6. Saida Definitiva,0,0,0,26,3,1,24
+594,14.85,6. Saida Definitiva,0,0,0,26,3,1,24
+595,14.875,6. Saida Definitiva,0,0,0,26,3,1,24
+596,14.9,6. Saida Definitiva,0,0,0,26,3,1,24
+597,14.925,6. Saida Definitiva,0,0,0,26,3,1,24
+598,14.95,6. Saida Definitiva,0,0,0,26,3,1,24
+599,14.975,6. Saida Definitiva,0,0,0,26,3,1,24
+600,15.0,6. Saida Definitiva,0,0,0,26,3,1,24
+601,15.025,6. Saida Definitiva,0,0,0,26,3,1,24
+602,15.05,6. Saida Definitiva,0,0,0,26,3,1,24
+603,15.075,6. Saida Definitiva,0,0,0,26,3,1,24
+604,15.1,6. Saida Definitiva,0,0,0,26,3,1,24
+605,15.125,6. Saida Definitiva,0,0,0,26,3,1,24
+606,15.15,6. Saida Definitiva,0,0,0,26,3,1,24
+607,15.175,6. Saida Definitiva,0,0,0,26,3,1,24
+608,15.2,6. Saida Definitiva,0,0,0,26,3,1,24
+609,15.225,6. Saida Definitiva,0,0,0,26,3,1,24
+610,15.25,6. Saida Definitiva,0,0,0,26,3,1,24
+611,15.275,6. Saida Definitiva,0,0,0,26,3,1,24
+612,15.3,6. Saida Definitiva,0,0,0,26,3,1,24
+613,15.325,6. Saida Definitiva,0,0,0,26,3,1,24
+614,15.35,6. Saida Definitiva,0,0,0,26,3,1,24
+615,15.375,6. Saida Definitiva,0,0,0,26,3,1,24
+616,15.4,6. Saida Definitiva,0,0,0,26,3,1,24
+617,15.425,6. Saida Definitiva,0,0,0,26,3,1,24
+618,15.45,6. Saida Definitiva,0,0,0,26,3,1,24
+619,15.475,6. Saida Definitiva,0,0,0,26,3,1,24
+620,15.5,6. Saida Definitiva,0,0,0,26,3,1,24
+621,15.525,6. Saida Definitiva,0,0,0,26,3,1,24
+622,15.55,6. Saida Definitiva,0,0,0,26,3,1,24
+623,15.575,6. Saida Definitiva,0,0,0,26,3,1,24
+624,15.6,6. Saida Definitiva,0,0,0,26,3,1,24
+625,15.625,6. Saida Definitiva,0,0,0,26,3,1,24
+626,15.65,6. Saida Definitiva,0,0,0,26,3,1,24
+627,15.675,6. Saida Definitiva,0,0,0,26,3,1,24
+628,15.7,6. Saida Definitiva,0,0,0,26,3,1,24
+629,15.725,6. Saida Definitiva,0,0,0,26,3,1,24
+630,15.75,6. Saida Definitiva,0,0,0,26,3,1,24
+631,15.775,6. Saida Definitiva,0,0,0,26,3,1,24
+632,15.8,6. Saida Definitiva,0,0,0,26,3,1,24
+633,15.825,6. Saida Definitiva,0,0,0,26,3,1,24
+634,15.85,6. Saida Definitiva,0,0,0,26,3,1,24
+635,15.875,6. Saida Definitiva,0,0,0,26,3,1,24
+636,15.9,6. Saida Definitiva,0,0,0,26,3,1,24
+637,15.925,6. Saida Definitiva,0,0,0,26,3,1,24
+638,15.95,6. Saida Definitiva,0,0,0,26,3,1,24
+639,15.975,6. Saida Definitiva,0,0,0,26,3,1,24
+640,16.0,6. Saida Definitiva,0,0,0,26,3,1,24
+641,16.025,6. Saida Definitiva,0,0,0,26,3,1,24
+642,16.05,6. Saida Definitiva,0,0,0,26,3,1,24
+643,16.075,6. Saida Definitiva,0,0,0,26,3,1,24
+644,16.1,6. Saida Definitiva,0,0,0,26,3,1,24
+645,16.125,6. Saida Definitiva,0,0,0,26,3,1,24
+646,16.15,6. Saida Definitiva,0,0,0,26,3,1,24
+647,16.175,6. Saida Definitiva,0,0,0,26,3,1,24
+648,16.2,6. Saida Definitiva,0,0,0,26,3,1,24
+649,16.225,6. Saida Definitiva,0,0,0,26,3,1,24
+650,16.25,6. Saida Definitiva,0,0,0,26,3,1,24
+651,16.275,6. Saida Definitiva,0,0,0,26,3,1,24
+652,16.3,6. Saida Definitiva,0,0,0,26,3,1,24
+653,16.325,6. Saida Definitiva,0,0,0,26,3,1,24
+654,16.35,6. Saida Definitiva,0,0,0,26,3,1,24
+655,16.375,6. Saida Definitiva,0,0,0,26,3,1,24
+656,16.4,6. Saida Definitiva,0,0,0,26,3,1,24
+657,16.425,6. Saida Definitiva,0,0,0,26,3,1,24
+658,16.45,6. Saida Definitiva,0,0,0,26,3,1,24
+659,16.475,6. Saida Definitiva,0,0,0,26,3,1,24
+660,16.5,6. Saida Definitiva,0,0,0,26,3,1,24
+661,16.525,6. Saida Definitiva,0,0,0,26,3,1,24
+662,16.55,6. Saida Definitiva,0,0,0,26,3,1,24
+663,16.575,6. Saida Definitiva,0,0,0,26,3,1,24
+664,16.6,6. Saida Definitiva,0,0,0,26,3,1,24
+665,16.625,6. Saida Definitiva,0,0,0,26,3,1,24
+666,16.65,6. Saida Definitiva,0,0,0,26,3,1,24
+667,16.675,6. Saida Definitiva,0,0,0,26,3,1,24
+668,16.7,6. Saida Definitiva,0,0,0,26,3,1,24
+669,16.725,6. Saida Definitiva,0,0,0,26,3,1,24
+670,16.75,6. Saida Definitiva,0,0,0,26,3,1,24
+671,16.775,6. Saida Definitiva,0,0,0,26,3,1,24
+672,16.8,6. Saida Definitiva,0,0,0,26,3,1,24
+673,16.825,6. Saida Definitiva,0,0,0,26,3,1,24
+674,16.85,6. Saida Definitiva,0,0,0,26,3,1,24
+675,16.875,6. Saida Definitiva,0,0,0,26,3,1,24
+676,16.9,6. Saida Definitiva,0,0,0,26,3,1,24
+677,16.925,6. Saida Definitiva,0,0,0,26,3,1,24
+678,16.95,6. Saida Definitiva,0,0,0,26,3,1,24
+679,16.975,6. Saida Definitiva,0,0,0,26,0,0,26
+680,17.0,6. Saida Definitiva,0,0,0,26,0,0,26
+681,17.025,6. Saida Definitiva,0,0,0,26,0,0,26
+682,17.05,6. Saida Definitiva,0,0,0,26,0,0,26
+683,17.075,6. Saida Definitiva,0,0,0,26,0,0,26
+684,17.1,6. Saida Definitiva,0,0,0,26,0,0,26
+685,17.125,6. Saida Definitiva,0,0,0,26,0,0,26
+686,17.15,6. Saida Definitiva,0,0,0,26,0,0,26
+687,17.175,6. Saida Definitiva,0,0,0,26,0,0,26
+688,17.2,6. Saida Definitiva,0,0,0,26,0,0,26
+689,17.225,6. Saida Definitiva,0,0,0,26,0,0,26
+690,17.25,6. Saida Definitiva,0,0,0,26,0,0,26
+691,17.275,6. Saida Definitiva,0,0,0,26,0,0,26
+692,17.3,6. Saida Definitiva,0,0,0,26,0,0,26
+693,17.325,6. Saida Definitiva,0,0,0,26,0,0,26
+694,17.35,6. Saida Definitiva,0,0,0,26,0,0,26
+695,17.375,6. Saida Definitiva,0,0,0,26,0,0,26
+696,17.4,6. Saida Definitiva,0,0,0,26,0,0,26
+697,17.425,6. Saida Definitiva,0,0,0,26,0,0,26
+698,17.45,6. Saida Definitiva,0,0,0,26,0,0,26
+699,17.475,6. Saida Definitiva,0,0,0,26,0,0,26
+700,17.5,6. Saida Definitiva,0,0,0,26,0,0,26
+701,17.525,6. Saida Definitiva,0,0,0,26,0,0,26
+702,17.55,6. Saida Definitiva,0,0,0,26,0,0,26
+703,17.575,6. Saida Definitiva,0,0,0,26,0,0,26
+704,17.6,6. Saida Definitiva,0,0,0,26,0,0,26
+705,17.625,6. Saida Definitiva,0,0,0,26,0,0,26
+706,17.65,6. Saida Definitiva,0,0,0,26,0,0,26
+707,17.675,6. Saida Definitiva,0,0,0,26,0,0,26
+708,17.7,6. Saida Definitiva,0,0,0,26,0,0,26
+709,17.725,6. Saida Definitiva,0,0,0,26,0,0,26
+710,17.75,6. Saida Definitiva,0,0,0,26,0,0,26
+711,17.775,6. Saida Definitiva,0,0,0,26,0,0,26
+712,17.8,6. Saida Definitiva,0,0,0,26,0,0,26
+713,17.825,6. Saida Definitiva,0,0,0,26,0,0,26
+714,17.85,6. Saida Definitiva,0,0,0,26,0,0,26
+715,17.875,6. Saida Definitiva,0,0,0,26,0,0,26
+716,17.9,6. Saida Definitiva,0,0,0,26,0,0,26
+717,17.925,6. Saida Definitiva,0,0,0,26,0,0,26
+718,17.95,6. Saida Definitiva,0,0,0,26,0,0,26
+719,17.975,6. Saida Definitiva,0,0,0,26,0,0,26

@@ -1,0 +1,4 @@
+metrica,ml_bruto,fsm_histerese,reducao_pct
+Chaveamentos Iluminação (ON/OFF),4,2,50.0%
+Chaveamentos HVAC (Trocas de Setpoint),45,6,86.7%
+Janelas com Luz Apagada c/ Ocupante Presente,0,0,0 erros

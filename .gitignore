@@ -1,0 +1,35 @@
+Python / Raspberry Pi
+
+pycache/
+*.py[cod]
+.venv/
+env/
+.env
+
+ESP-IDF / C++
+
+build/
+managed_components/
+dependencies.lock
+sdkconfig
+sdkconfig.old
+
+Dados locais e bancos de dados
+
+*.csv
+
+*.db
+
+Sistema Operacional e Editor
+
+.DS_Store
+Thumbs.db
+.vscode/
+
+Documentação e arquivos locais privados
+
+docs/
+docs/
+docs/
+docs/
+docs/

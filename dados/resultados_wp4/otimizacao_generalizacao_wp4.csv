@@ -1,0 +1,7 @@
+sensores,modelo,cv5_acc_pct,intersessao_12x_acc,intersessao_12x_std,intersessao_12x_f1,interdias_acc_pct,inf_ms
+3 nós (node_1+2+3),Random Forest,92.6712,82.2508,6.8105,0.8027,100.0000,5.2755
+3 nós (node_1+2+3),SVM (RBF),92.8478,73.9595,12.7716,0.7189,100.0000,0.1775
+3 nós (node_1+2+3),MLP (32-16),92.4280,72.9078,8.6024,0.7101,100.0000,0.1407
+2 nós Alta SNR (node_2+3),Random Forest,90.2462,75.3633,11.3948,0.7362,100.0000,5.3990
+2 nós Alta SNR (node_2+3),SVM (RBF),92.3268,78.8344,9.8183,0.7678,100.0000,0.1774
+2 nós Alta SNR (node_2+3),MLP (32-16),87.8542,74.2933,9.1514,0.7213,94.4330,0.1472
